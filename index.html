@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Molecula</title>
+<meta name="description" content="Звонки друзьям на Mac, Windows и в браузере. Direct, encrypted calls with friends on Mac, Windows and the web.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Molecula">
+<meta property="og:description" content="Нажми на друга и говори. Mac, Windows и браузер.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dynxssy.github.io/molecula/">
+<meta property="og:image" content="https://dynxssy.github.io/molecula/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="molecule.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="top wrap">
+  <b>Molecula</b>
+  <nav aria-label="Язык / Language">
+    <button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button>
+    <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero wrap">
+  <div class="say">
+    <h1 data-t="title">Нажми на друга и говори</h1>
+    <p data-t="lead">Звонки друзьям на Mac, Windows и в браузере. Голос идёт напрямую между вами и зашифрован.</p>
+  </div>
+  <div class="get" id="get">
+    <a class="btn" data-os="web" href="app/"><span data-t="web">Открыть в браузере</span></a>
+    <a class="btn" data-os="mac" href="https://github.com/dynxssy/molecula/releases/latest/download/Molecula-mac.dmg"><span data-t="mac">Скачать для Mac</span></a>
+    <a class="btn" data-os="win" href="https://github.com/dynxssy/molecula/releases/latest/download/Molecula-windows-setup.exe"><span data-t="win">Скачать для Windows</span></a>
+    <p id="need" data-t="need_web">Работает сразу, ставить ничего не нужно.</p>
+  </div>
+</section>
+
+<figure class="show wrap">
+  <div class="app" id="app"></div>
+  <figcaption data-t="caption">Так выглядит главный экран. Выбери имя, и появится молекула этого друга. Имена для примера.</figcaption>
+</figure>
+
+<section class="inside wrap">
+  <div class="voice"><canvas id="voice" aria-hidden="true"></canvas><p data-t="voice">Во время разговора молекула движется от голоса.</p></div>
+  <div>
+    <h2 data-t="inside">Что умеет</h2>
+    <dl>
+      <div><dt data-t="f1">Только друзья</dt><dd data-t="f1d">Обменяйтесь кодом, и друг появится в списке. Незнакомые не увидят тебя и не позвонят.</dd></div>
+      <div><dt data-t="f2">Напрямую</dt><dd data-t="f2d">Звук и видео идут от тебя к другу зашифрованными. Небольшой сервер хранит список друзей и помогает вам найти друг друга.</dd></div>
+      <div><dt data-t="f3">До шести человек</dt><dd data-t="f3d">Нажми на ещё одного друга во время разговора, чтобы позвать его в тот же звонок.</dd></div>
+      <div><dt data-t="f4">Камера и экран</dt><dd data-t="f4d">Включаются одной кнопкой в звонке. Экран можно показать с компьютера.</dd></div>
+      <div><dt data-t="f5">Не мешает играм</dt><dd data-t="f5d">Пока ты в другом окне, молекула замирает и не нагружает компьютер.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="setup wrap">
+  <h2 data-t="setup">Как поставить</h2>
+  <div id="setup">
+    <article data-os="mac">
+      <h3>Mac</h3>
+      <div>
+        <ol>
+          <li data-t="m1">Открой скачанный файл и перетащи Molecula в «Программы».</li>
+          <li data-t="m2">Запусти её. macOS предупредит, что не может проверить приложение. Нажми «Готово».</li>
+          <li data-t="m3">Открой «Системные настройки», затем «Конфиденциальность и безопасность». Внизу нажми «Всё равно открыть» и подтверди.</li>
+        </ol>
+        <p data-t="mwhy">Это нужно один раз. У Molecula пока нет платной подписи Apple, поэтому система её не узнаёт. Скачивай только с этой страницы.</p>
+      </div>
+    </article>
+    <article data-os="win">
+      <h3>Windows</h3>
+      <div>
+        <ol>
+          <li data-t="w1">Открой скачанный файл. Если браузер сомневается, выбери «Сохранить».</li>
+          <li data-t="w2">Появится синее окно «Система Windows защитила ваш компьютер». Нажми «Подробнее», потом «Выполнить в любом случае».</li>
+        </ol>
+        <p data-t="wwhy">Windows так встречает программы без платной подписи. Скачивай только с этой страницы. Если такой кнопки нет, открой Molecula в браузере.</p>
+      </div>
+    </article>
+    <article data-os="ios">
+      <h3 data-t="iphone">iPhone и iPad</h3>
+      <div>
+        <ol>
+          <li><a href="app/" data-t="i1">Открой веб-версию в Safari.</a></li>
+          <li data-t="i2">Нажми «Поделиться». Если кнопки не видно, она за тремя точками рядом с адресом.</li>
+          <li data-t="i3">Прокрути вниз, нажми «На экран „Домой“» и «Добавить».</li>
+          <li data-t="i4">Открой Molecula с новой иконки и создай профиль уже там.</li>
+        </ol>
+        <p data-t="iwhy">App Store не нужен. Во время звонка держи Molecula на экране: если заблокировать телефон, iPhone выключит микрофон.</p>
+      </div>
+    </article>
+    <article data-os="web">
+      <h3 data-t="android">Android и всё остальное</h3>
+      <div>
+        <ol>
+          <li><a href="app/" data-t="a1">Открой веб-версию в браузере.</a></li>
+          <li data-t="a2">Введи имя и разреши микрофон.</li>
+        </ol>
+        <p data-t="awhy">Отдельного приложения для Android нет, веб-версия работает прямо в браузере.</p>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="wrap"><img src="icon.png" alt="" width="40" height="40"><b>Molecula</b><a href="app/" data-t="web">Открыть в браузере</a></footer>
+</body>
+</html>

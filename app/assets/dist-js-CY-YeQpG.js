@@ -1,0 +1,1 @@
+import{c as e}from"./updater-DhJqQDje.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
