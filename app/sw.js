@@ -1,4 +1,4 @@
-const BUILD = "cc678c5c02b5";
+const BUILD = "b2226264a6bc";
 const FILES = [
 	"/molecula/app/",
 	"/molecula/app/manifest.webmanifest",
@@ -7,17 +7,17 @@ const FILES = [
 	"/molecula/app/assets/InstallHint-Dkk12PKj.js",
 	"/molecula/app/assets/PushPrompt-K8UwJDrK.js",
 	"/molecula/app/assets/accept-CuI5FByd.wav",
-	"/molecula/app/assets/app-main-DHSENwYi.js",
+	"/molecula/app/assets/app-main-BkVxNix9.js",
 	"/molecula/app/assets/check-DBN_2c--.js",
 	"/molecula/app/assets/client-Bmy3LoBm.js",
 	"/molecula/app/assets/dial-DKEbBZWC.wav",
-	"/molecula/app/assets/dist-js-Bj-NzawN.js",
-	"/molecula/app/assets/dist-js-CY-YeQpG.js",
-	"/molecula/app/assets/dist-js-UXS0s31Y.js",
+	"/molecula/app/assets/dist-js-BbmhuUPu.js",
+	"/molecula/app/assets/dist-js-BceUWZxf.js",
+	"/molecula/app/assets/dist-js-CBKWHME8.js",
 	"/molecula/app/assets/end-DhixVWN7.wav",
 	"/molecula/app/assets/gate.worklet-CWRimL0O.js",
 	"/molecula/app/assets/i18n-D0-cQh7_.js",
-	"/molecula/app/assets/index-v6fpVdAd.js",
+	"/molecula/app/assets/index-DFoQSXlJ.js",
 	"/molecula/app/assets/mute-CFrH0sx_.wav",
 	"/molecula/app/assets/pcm.worklet-CVpk4bb9.js",
 	"/molecula/app/assets/profile-BYcGLw3I.js",
@@ -28,9 +28,9 @@ const FILES = [
 	"/molecula/app/assets/styles-CD6ZeZNg.css",
 	"/molecula/app/assets/styles-D_JO-Rj9.js",
 	"/molecula/app/assets/unmute-BxVz0UDU.wav",
-	"/molecula/app/assets/update-DM_8GZjU.js",
-	"/molecula/app/assets/updater-DhJqQDje.js",
-	"/molecula/app/assets/window-BpJQiAAv.js",
+	"/molecula/app/assets/update-CgZaDyfZ.js",
+	"/molecula/app/assets/updater-B9GDjCdm.js",
+	"/molecula/app/assets/window-B1b_u3WR.js",
 	"/molecula/app/assets/workletProcessor-CTUsFnsu.js"
 ];
 const HOME = FILES[0];
